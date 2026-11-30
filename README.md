@@ -7,6 +7,7 @@
 I build modern web applications and business systems, with a focus on maintainable architecture,
 reliable integrations, and practical user experiences.
 
+[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-8B5CF6?style=for-the-badge&logo=vercel&logoColor=white)](https://taher-ahmad-portfolio-wheat.vercel.app/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/taher-ahmad-72787396/)
 [![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/taherahmadDev)
 
@@ -71,6 +72,7 @@ Some professional and product work is maintained in private repositories or unde
 
 I'm open to connecting with developers, engineering teams, and people building useful software.
 
+- Portfolio: [taher-ahmad-portfolio](https://taher-ahmad-portfolio-wheat.vercel.app/)
 - LinkedIn: [Taher Ahmad](https://www.linkedin.com/in/taher-ahmad-72787396/)
 - GitHub: [@taherahmadDev](https://github.com/taherahmadDev)
 
